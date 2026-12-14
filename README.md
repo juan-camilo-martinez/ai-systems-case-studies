@@ -12,8 +12,8 @@ I'm Juan Camilo Martínez, an AI automation engineer and forward deployed engine
 | El Buscador (La Falla D.F.) | Finds funding calls, extracts rules, dates and amounts from PDFs, and scores strategic fit | n8n, Airtable, Playwright, RAG with pgvector | 11,189 chunks from 197 documents | [04](04-opportunity-intelligence.md) |
 | Stakeholder API (La Falla D.F.) | Consolidates contact files into one master table with an API, sheet sync and n8n intake flows | Python ETL, FastAPI, PostgreSQL, Apps Script, n8n | 14 source files, 5 n8n flows | [05](05-stakeholder-api.md) |
 | Project Lab | A local app where Claude Code fills project records over MCP, behind an evidence gate and owner approval | FastAPI, SQLite, MCP SDK, Next.js | 1,522 tests passing, 226 commits in 6 days | [06](06-project-lab-mcp.md) |
-| BIM reconstruction pipeline | Sourced parameters drive a financial engine, a zoning calculator, Excel, Word, a deck, Revit models and Blender renders | Python, Revit add-ins, Blender | 5 reference totals reproduced to the peso | [07](07-bim-reconstruction-pipeline.md) |
-| Case pipeline (Profin) | Intake form to legal documents, invoice and client email, with Trello as the state machine | n8n, Trello, Zoho Invoice, Google Docs, Gmail | 4 workflows, 75 nodes | [08](08-case-pipeline-n8n.md) |
+| Automated feasibility studies (BIM) | Sourced parameters drive a development pro forma, a zoning capacity analysis, Excel, Word, a deck, Revit models and Blender renders | Python, Revit add-ins, Blender | 5 reference totals reproduced to the peso | [07](07-bim-reconstruction-pipeline.md) |
+| Case pipeline (Profin) | Intake form to legal documents, invoice and client email, with the CRM board as the state machine | n8n, CRM, ERP invoicing, Google Docs, Gmail | 4 workflows, 75 nodes | [08](08-case-pipeline-n8n.md) |
 
 For BIM work (Revit automation, PDF to CAD, IFC, field damage assessment), see [bim-automation-workflows](https://github.com/juan-camilo-martinez/bim-automation-workflows).
 
