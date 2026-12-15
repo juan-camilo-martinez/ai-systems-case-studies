@@ -30,7 +30,7 @@ The five stories below are the ones I tell in interviews. The table after them l
 
 ## 3. Yes is an action
 
-**System:** [strategic management platform](01-strategic-management-platform.md), Telegram agent.
+**System:** [strategic management platform](01-strategic-management-platform.md), multichannel agent.
 
 **Problem.** On the agent's first real day with the CEO, it offered to assign a task. The CEO replied "Sí". The agent said it had registered the task. A database check found it in no table. In the same session the agent produced a realistic two-step confirmation token without calling anything, and looped proposing the action again.
 

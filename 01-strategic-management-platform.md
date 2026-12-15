@@ -1,4 +1,4 @@
-# Strategic management platform and Telegram agent
+# Strategic management platform and multichannel agent
 
 **Client:** La Falla D.F., an audiovisual production company in Colombia.
 **My role:** I designed, built, deployed and operated the system.
@@ -9,7 +9,7 @@ The CEO kept the company strategy in documents and needed one place to run the c
 
 I built Centro de Gerencia. It turns those documents into 7 strategic axes with goals and milestones, a risk matrix, a cash position, tasks synced with Google Tasks, and projects with a work breakdown structure. Each morning the CEO gets a short list of proposals to accept or reject.
 
-Gentil, the company's assistant on Telegram, runs on OpenClaw, reads the platform through an MCP server, and acts only through signed tools.
+Gentil, the company's multichannel assistant, runs on OpenClaw, reads the platform through an MCP server, and acts only through signed tools.
 
 ## Architecture
 
@@ -25,7 +25,7 @@ flowchart TD
     KG --> API
     API --> UI["React dashboard for the CEO"]
     API --> MCP["MCP server with HMAC tokens"]
-    TG["Team on Telegram"] --> AG["Gentil on OpenClaw"]
+    TG["Team chat channels"] --> AG["Gentil on OpenClaw"]
     AG --> MCP
     API --> MON["Celador monitor and alerts"]
     classDef ai fill:#b8f5d0,stroke:#0b3d24,color:#0b3d24;

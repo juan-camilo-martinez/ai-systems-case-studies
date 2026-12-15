@@ -6,7 +6,7 @@ I'm Juan Camilo Martínez, an AI automation engineer and forward deployed engine
 
 | System | What it does | Stack | Key number | Write-up |
 |---|---|---|---|---|
-| Strategic management platform and Telegram agent (La Falla D.F.) | Turns a company's strategy documents into 7 strategic axes, goals, risks, cash and tasks; a Telegram agent acts only through signed tools | FastAPI, PostgreSQL, pgvector, React, OpenClaw, MCP | 4,783 tests passing across 297 files as the deploy gate (Dec 4) | [01](01-strategic-management-platform.md) |
+| Strategic management platform and multichannel agent (La Falla D.F.) | Turns a company's strategy documents into 7 strategic axes, goals, risks, cash and tasks; a multichannel agent acts only through signed tools | FastAPI, PostgreSQL, pgvector, React, OpenClaw, MCP | 4,783 tests passing across 297 files as the deploy gate (Dec 4) | [01](01-strategic-management-platform.md) |
 | Hermes team agents | Personal AI agents for a reconstruction committee, with a per-message model router and human-confirmed email, calendar and Drive actions | Hermes Agent, Claude, FastAPI, Docker | 5 member profiles in one container | [02](02-hermes-team-agents.md) |
 | Self-organizing inbox (Cerebro) | Files dropped in a Drive folder get classified, renamed, filed and written into a cited wiki | n8n, FastAPI, Jev, NVIDIA NIM, Groq, git | 97% area accuracy on 71 documents | [03](03-self-organizing-inbox.md) |
 | El Buscador (La Falla D.F.) | Finds funding calls, extracts rules, dates and amounts from PDFs, and scores strategic fit | n8n, Airtable, Playwright, RAG with pgvector | 11,189 chunks from 197 documents | [04](04-opportunity-intelligence.md) |
